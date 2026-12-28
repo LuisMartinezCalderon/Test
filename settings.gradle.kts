@@ -1,5 +1,3 @@
-rootProject.name = "CloudstreamPlugins"
-
 pluginManagement {
     repositories {
         google()
@@ -8,6 +6,12 @@ pluginManagement {
         maven("https://jitpack.io")
     }
 }
+
+plugins {
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
+}
+
+rootProject.name = "CloudstreamPlugins"
 
 dependencyResolutionManagement {
     repositories {
